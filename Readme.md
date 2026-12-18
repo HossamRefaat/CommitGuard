@@ -1,5 +1,7 @@
 # CommitGuard
 
+**Review Before You Commit.**
+
 CommitGuard is an AI-powered pre-commit code reviewer that analyzes staged Git changes, identifies potential bugs and security vulnerabilities, and generates Conventional Commit messages.
 
 It uses a .NET CLI application to collect staged changes and an n8n workflow to orchestrate AI-powered code reviews.
