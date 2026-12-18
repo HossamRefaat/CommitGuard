@@ -1,0 +1,14 @@
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/CommitGuard.CLI
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/CommitGuard.CLI.deps.json
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/CommitGuard.CLI.runtimeconfig.json
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/CommitGuard.CLI.dll
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/CommitGuard.CLI.pdb
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.GeneratedMSBuildEditorConfig.editorconfig
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.AssemblyInfoInputs.cache
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.AssemblyInfo.cs
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.csproj.CoreCompileInputs.cache
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.dll
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/refint/CommitGuard.CLI.dll
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.pdb
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/CommitGuard.CLI.genruntimeconfig.cache
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/ref/CommitGuard.CLI.dll

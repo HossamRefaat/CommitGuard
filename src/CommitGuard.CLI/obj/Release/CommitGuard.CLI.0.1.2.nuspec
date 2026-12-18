@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>CommitGuard.CLI</id>
+    <version>0.1.2</version>
+    <authors>CommitGuard</authors>
+    <description>AI-powered pre-commit code reviewer.</description>
+    <packageTypes>
+      <packageType name="DotnetTool" />
+    </packageTypes>
+    <repository type="git" />
+  </metadata>
+  <files>
+    <file src="/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/obj/Release/net10.0/DotnetToolSettings.xml" target="tools/net10.0/any/DotnetToolSettings.xml" />
+    <file src="/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.deps.json" target="tools/net10.0/any/CommitGuard.CLI.deps.json" />
+    <file src="/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.dll" target="tools/net10.0/any/CommitGuard.CLI.dll" />
+    <file src="/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.pdb" target="tools/net10.0/any/CommitGuard.CLI.pdb" />
+    <file src="/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.runtimeconfig.json" target="tools/net10.0/any/CommitGuard.CLI.runtimeconfig.json" />
+  </files>
+</package>

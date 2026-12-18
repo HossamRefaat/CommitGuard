@@ -1,0 +1,5 @@
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.dll
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.deps.json
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.runtimeconfig.json
+/home/hossam/Projects/CommitGuard/src/CommitGuard.CLI/bin/Release/net10.0/publish/CommitGuard.CLI.pdb
